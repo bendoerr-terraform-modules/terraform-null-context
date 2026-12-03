@@ -22,4 +22,4 @@ jobs:
       packages: read
       actions: read
       contents: read
-    uses: bendoerr-terraform-modules/workflows/.github/workflows/codeql.yml@a955ed53d69fc3f6664e2a15a39d9683dcc8912f # v1.3.3-candidate
+    uses: bendoerr-terraform-modules/workflows/.github/workflows/codeql.yml@8f58d3eecd2df9e9ec92a8d8a52faddb6ec969bd # v1.3.3
