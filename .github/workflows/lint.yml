@@ -19,7 +19,7 @@ jobs:
     permissions:
       contents: read
       pull-requests: write
-    uses: bendoerr-terraform-modules/workflows/.github/workflows/lint.yml@d72cfaafccf23642aaf8bd317bf68f6d9bacd635 # v1.3.0
+    uses: bendoerr-terraform-modules/workflows/.github/workflows/lint.yml@f980d731a98cd8185370a7e0666f705474f813f6 # v1.3.1
     with:
       tflint_version: ""
       markdownlint_flags: ""
