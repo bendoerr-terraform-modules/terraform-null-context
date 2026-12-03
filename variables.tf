@@ -127,7 +127,3 @@ variable "context" {
   description = "Allows the merging of an existing context with this one."
   nullable    = true
 }
-
-variable "zz_planted_undocumented" {
-  type = string
-}
