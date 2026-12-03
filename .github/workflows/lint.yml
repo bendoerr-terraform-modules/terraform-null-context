@@ -22,6 +22,7 @@ jobs:
     uses: bendoerr-terraform-modules/workflows/.github/workflows/lint.yml@f980d731a98cd8185370a7e0666f705474f813f6 # v1.3.1
     with:
       tflint_version: ""
+      golangci_lint_version: "" # TEMPORARY: workflows#27 twin, removed before merge
       markdownlint_flags: ""
   paperwork:
     # Tripwire for repos born from the template: fails until the new-repo checklist
