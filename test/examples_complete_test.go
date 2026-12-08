@@ -1,6 +1,7 @@
 package test_test
 
 import (
+	"context"
 	"fmt"
 	"reflect"
 	"testing"
@@ -11,6 +12,7 @@ import (
 )
 
 func TestExamplesComplete(t *testing.T) {
+	ctx := context.Background()
 	rootFolder := "../"
 	terraformFolderRelativeToRoot := "examples/complete"
 
@@ -24,10 +26,10 @@ func TestExamplesComplete(t *testing.T) {
 	}
 
 	// At the end of the test, run `terraform destroy` to clean up any resources that were created
-	defer terraform.Destroy(t, terraformOptions)
+	defer terraform.DestroyContext(t, ctx, terraformOptions)
 
 	// This will run `terraform init` and `terraform apply` and fail the test if there are any errors
-	terraform.InitAndApply(t, terraformOptions)
+	terraform.InitAndApplyContext(t, ctx, terraformOptions)
 
 	// Type for capturing shared context
 	//nolint:revive,staticcheck // These are external names
@@ -179,7 +181,7 @@ func TestExamplesComplete(t *testing.T) {
 	for _, tc := range tests {
 		t.Run(tc.outputVar, func(tt *testing.T) {
 			output := shared{}
-			terraform.OutputStruct(tt, terraformOptions, tc.outputVar, &output)
+			terraform.OutputStructContext(tt, ctx, terraformOptions, tc.outputVar, &output)
 			if !reflect.DeepEqual(tc.shared, output) {
 				tt.Fatal(makediff(tc.shared, output))
 			}
