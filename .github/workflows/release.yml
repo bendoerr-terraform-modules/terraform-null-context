@@ -16,4 +16,4 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-    uses: bendoerr-terraform-modules/workflows/.github/workflows/release.yml@8f58d3eecd2df9e9ec92a8d8a52faddb6ec969bd # v1.3.3
+    uses: bendoerr-terraform-modules/workflows/.github/workflows/release.yml@6dc90e3b2c08d02acd08571fb5dbf7d9e78a38d4 # v1.3.4
